@@ -1,155 +1,170 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TEOWIKI</title>
-  <link rel="stylesheet" href="../CSS/style.css" />
-  <link rel="icon" href="/SRC/ASSETS/Images/Imagem_1.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TEOWIKI | O que é Teologia</title>
+
+  <!-- Link Bootstrap, CSS e Favicon -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/indexArticles.css">
+
+  <link rel="icon" href="../ASSETS/Images/Imagem_1.png" type="image/png">
 </head>
+
 <body>
 
-
+  <!-- Barra de progresso -->
   <div id="ProgressBar">
     <div id="RealProgress"></div>
   </div>
-  <header>
-      <div id="-VOLTAR AO TOPO-" class="Logotipo">
-      <h1>TEOWIKI</h1>
-      <img src="../ASSETS/Images/Imagem_1.png" id="imagem1" alt="Logotipo da TEOWIKI">
+
+  <!-- Cabeçalho -->
+  <header class="site-header text-center py-4" id="topo">
+    <div class="container">
+
+      <div class="brand d-flex justify-content-center align-items-center gap-3 flex-wrap">
+        <h1>TEOWIKI</h1>
+
+        <img
+          src="../ASSETS/Images/Imagem_1.png"
+          alt="Logotipo TEOWIKI"
+        >
       </div>
+
       <p>Sabedoria, transparência e profissionalismo</p>
+
+    </div>
   </header>
-  <main>
 
-     <nav>
-      <div class="Título">
-      <h1>TEOWIKI</h1>
-      <button id="tema">Mudar tema</button>
+  <!-- Navegação -->
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top">
+
+    <div class="container">
+
+      <a class="navbar-brand" href="../../index.html">
+        TEOWIKI
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-label="Abrir navegação"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#topo">Voltar ao topo</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contato">Contato</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="Serviços.html">Artigos</a>
+          </li>
+
+          <li class="nav-item ms-lg-3">
+            <button id="tema" type="button">
+              Mudar tema
+            </button>
+          </li>
+
+        </ul>
+
       </div>
-      <a href="#-VOLTAR AO TOPO-">-VOLTAR AO TOPO-</a>
-      <a href="#-CONTATO-">-CONTATO-</a>
-      <a href="Serviços.html">-PÁGINA ANTERIOR-</a>
-    </nav>
-    <aside>
-      <a href="#-introducao-">-INTRODUÇÃO-</a>
-      <a href="#-centros-de-estudo-">-CENTROS DE ESTUDO-</a>
-      <a href="#-centros-religiosos-">-CENTROS RELIGIOSOS-</a>
-      <a href="#-conclusao-">-CONCLUSÃO-</a>
-    </aside>
+    </div>
+  </nav>
 
-    <section>
-      <article id="-introducao-" class="Conteúdo">
-        <h2>O Coração do Conhecimento Sagrado: Centros de Estudo e Centros Religiosos na Teologia</h2>
-        <p>
-        A teologia, enquanto estudo racional da fé e das divindades, não se desenvolve no vácuo. Ela ganha vida,
-        forma e profundidade por meio de instituições fundamentais: os centros de estudo (academias, faculdades e seminários)
-        e os centros religiosos (templos, mosteiros, igrejas e terreiros).
-        Embora frequentemente colaborem entre si, essas duas esferas possuem papéis distintos e complementares na preservação,
-        difusão e evolução do pensamento teológico.
-        </p>
-      </article>
+  <!-- Conteúdo -->
+  <main class="container my-5">
 
-      <article id="-centros-de-estudo-" class="Conteúdo">
-        <h2>Centros de Estudo Teológico: A Abordagem Acadêmica e Crítica</h2>
-        <p>
-            Os centros de estudo são os ambientes voltados para a investigação científica, histórica,
-            filosófica e linguística dos textos e tradições sagradas. Eles se dividem essencialmente em duas categorias:
-        </p>
-        <div id="Lista">
-          <li>
-            <strong>Faculdades e Universidades:</strong>Instituições de ensino superior que oferecem cursos de graduação e pós-graduação em teologia.
-            Elas promovem uma abordagem crítica, interdisciplinar e metodológica, incentivando a pesquisa acadêmica e a produção de conhecimento
-            original. Os alunos são expostos a debates contemporâneos, análises históricas e estudos comparativos entre diferentes tradições religiosas.
-          </li>
-          <li>
-            <strong>Seminários e Institutos de Formação:</strong>Focados na formação prática de líderes religiosos, esses centros combinam estudo acadêmico
-            com treinamento pastoral. Eles enfatizam a aplicação da teologia na vida comunitária, no aconselhamento espiritual e na liderança religiosa,
-            preparando os estudantes para servir em suas respectivas comunidades de fé.
-          </li>
+    <div class="row g-4">
+
+      <!-- Sumário lateral -->
+      <aside class="col-lg-3">
+
+        <div class="table-of-contents">
+
+          <h2> Neste artigo </h2>
+
+          <a href="#definicao">Papel da teologia</a>
+          <a href="#origem">Aplicações antigas</a>
+          <a href="#escolastica">Aplicações atuais</a>
+          <a href="#reforma">Conclusão</a>
+
         </div>
-        <p>
-            Nesses espaços, o debate é estimulado por meio da exegese (interpretação textual profunda), do estudo
-            de línguas antigas (como o hebraico bíblico, o grego antigo, o latim ou o árabe clássico) e da filosofia.
-        </p>
-      </article>
 
-      <article id="-centros-religiosos-" class="Conteúdo">
-        <h2>Centros Religiosos: O Lugar da Vivência e da Tradição</h2>
-        <p>
-            Se os centros de estudo são a "mente" da teologia, os centros religiosos são o seu "coração"
-            e "corpo". Igrejas, sinagogas, mesquitas, templos budistas, terreiros de candomblé e 
-            centros espíritas são os locais onde a teologia deixa de ser apenas teoria e se torna prática comunitária.
-        </p>
-        <p>
-            Nesses espaços, a teologia é vivida através de rituais, liturgias, celebrações e práticas espirituais.
-            A transmissão do conhecimento teológico ocorre de forma oral e experiencial, muitas vezes complementando
-            o aprendizado acadêmico. Além disso, os centros religiosos desempenham um papel crucial na preservação
-            das tradições e na formação moral e ética dos fiéis.
-        </p>
-        <div id="Lista">
-          <li>
-            <strong>Templos e Igrejas:</strong>Servem como locais de culto, oração e celebração dos sacramentos. Eles são fundamentais para a prática da fé,
-            oferecendo um espaço para a comunidade se reunir, refletir e fortalecer seus laços espirituais.
-          </li>
-          <li>
-            <strong>Mosteiros e Conventos:</strong>Esses centros são dedicados à vida contemplativa e à preservação de tradições religiosas específicas.
-            Eles oferecem um ambiente de retiro, estudo e meditação, permitindo que os indivíduos aprofundem sua compreensão teológica
-            e espiritual.
-          </li>
-        </div>
-        <figure>
-          <img src="../ASSETS/Images/Imagem 2 Centros.jpg" alt="Mosteiro religioso">
-          <img src="../ASSETS/Images/Imagem 3 Centros.jpg" alt="Convento religioso">
-        </figure>
-        <p id="Legenda">
-            Imagens de um mosteiro e de um convento
-        </p>
-      </article>
-      <article id="-conclusao-" class="Conteúdo">
-        <h2>Conclusão</h2>
-        <p>
-            A saúde de uma tradição religiosa depende do equilíbrio e do diálogo entre esses dois centros:
-            Sem os centros religiosos, a teologia corre o risco de se tornar uma disciplina puramente intelectual
-            , fria e distante das dores e aspirações humanas.
-            Sem os centros de estudo, a prática religiosa pode facilmente decair no dogmatismo cego, no
-            fundamentalismo ou na perda de suas raízes históricas originais.
-            Quando interagem de forma saudável, os centros de estudo fornecem clareza textual, ética e
-            histórica para que os centros religiosos possam atuar no mundo de forma consciente, enquanto
-            a vivência prática das comunidades religiosas envia novos dilemas morais e existenciais para que os acadêmicos
-            investiguem.
-        </p>
-      </article>
+      </aside>
 
-      <div class="Barradecorativa"></div>
-    </section>
+      <!-- Artigo gerado por conversão do Mardown -->
+      <section class="col-lg-9">
 
-    <footer id="-CONTATO-">
-      <h2>Contato:</h2>
-      <div class="Contatos">
-        <p><a href="https://wa.me/11111111" target="_blank"><img src="/SRC/ASSETS/Images/WhatsApp.png" id="whatFixo"></a></p>
-        <p><a href="https://instagram.com" target="_blank"><img src="/SRC/ASSETS/Images/Instagram.png" id="insta"></a></p>
-      </div>
-      <div class="Contatos">
-        <p>
-          Todos os direitos reservados &copy;
-        </p>
-        <p>
-          TEOWIKI
-        </p>
-        <p>
-          Desenvolvido por <strong>Gabriel Alves Faria</strong>
-        </p>
-      </div>
-      <div class="Contatos">
-        <p>Os conteúdos usados para redigir os artigos e algumas imagens tiveram auxílio de IA</p>
-      </div>
-      <p>&copy; 2026</p>
-    </footer>
-    <a href="https://wa.me/11111111" target="_blank" id="compartilhar"><img src="/SRC/ASSETS/Images/WhatsApp.png"></a>
+        <article class="article-container">
+
+          <div class="article-header">
+            <span>TEOLOGIA</span>
+            <h2>Onde vive a tradição teológica?</h2>
+            <p>Conheça os locais onde permanece preservado o estudo e ensino da teologia.</p>
+          </div>
+
+          <div id="conteudo-artigo" class="markdown-content" data-md="../ARTICLES/centrosReligiosos.md">
+            <p class="text-center">Carregando artigo...</p>
+          </div>
+
+        </article>
+
+      </section>
+
+    </div>
   </main>
-  <script src="/SRC/JAVASCRIPT/scroll.js"></script>
-  <script src="/SRC/JAVASCRIPT/destaqueAside.js"></script>
-  <script src="/SRC/JAVASCRIPT/mudarTema.js"></script>
+
+  <!-- Rodapé -->
+  <footer id="contato" class="site-footer text-center py-5">
+
+    <div class="container">
+
+      <h2>Contato</h2>
+
+      <div class="d-flex justify-content-center gap-4 my-4">
+
+        <a href="https://wa.me/11111111" target="_blank" rel="noopener noreferrer">
+          <img src="../ASSETS/Images/WhatsApp.png" alt="WhatsApp">
+        </a>
+
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <img src="../ASSETS/Images/Instagram.png" alt="Instagram">
+        </a>
+
+      </div>
+
+      <p>Todos os direitos reservados © TEOWIKI</p>
+      <p>Desenvolvido por <strong>Gabriel Alves Faria</strong></p>
+      <small>Os conteúdos e algumas imagens tiveram auxílio de IA.</small>
+
+    </div>
+
+  </footer>
+
+  <!-- Scripts Bootstrap, Javascript, Marked.js e Purifiy.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+  <script src="../JAVASCRIPT/converterMd.js"></script>
+  <script src="../JAVASCRIPT/mudarTema.js"></script>
+  <script src="../JAVASCRIPT/scroll.js"></script>
+  <script src="../JAVASCRIPT/destaqueAside.js"></script>
+
 </body>
 </html>
+

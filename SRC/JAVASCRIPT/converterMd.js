@@ -1,50 +1,57 @@
- async function carregarArtigo() {
 
-      const area = document.getElementById("conteudo-artigo");
+/* CONVERSOR MARKDOWN - TEOWIKI */
 
-      try {
+document.addEventListener("DOMContentLoaded", carregarArtigo);
 
-        const resposta = await fetch("../ARTICLES/teologia.md");
+async function carregarArtigo() {
+  const artigo = document.querySelector("#conteudo-artigo");
 
-        if (!resposta.ok) {
-          throw new Error("Não foi possível carregar o artigo.");
-        }
+  if (!artigo) return;
 
-        const markdown = await resposta.text();
+  // Identifica o arquivo Markdown da página
+  const arquivo = artigo.dataset.md;
 
-        const html = marked.parse(markdown);
+  try {
+    const resposta = await fetch(arquivo);
 
-        area.innerHTML = DOMPurify.sanitize(html);
-
-        // IDs para navegação pelo sumário
-        const secoes = {
-          "O que é teologia": "definicao",
-          "Origem da Teologia": "origem",
-          "A Escolástica: A Teologia como Ciência": "escolastica",
-          "A Reforma Protestante e a Modernidade": "reforma",
-          "Subdivisões da Teologia": "subdivisoes"
-        };
-
-        area.querySelectorAll("h2, h3").forEach(titulo => {
-
-          const texto = titulo.textContent.trim();
-
-          if (secoes[texto]) {
-            titulo.id = secoes[texto];
-          }
-
-        });
-
-      } catch (erro) {
-
-        area.innerHTML = `
-          <p class="error-message">
-            Não foi possível carregar o artigo. Verifique o arquivo Markdown.
-          </p>
-        `;
-
-        console.error(erro);
-      }
+    if (!resposta.ok) {
+      throw new Error("Não foi possível carregar o artigo.");
     }
 
-    carregarArtigo();
+    const markdown = await resposta.text();
+
+    // Converte Markdown em HTML e sanitiza o resultado
+    const html = marked.parse(markdown);
+    artigo.innerHTML = DOMPurify.sanitize(html);
+
+    // Gera IDs para os títulos
+    const titulos = artigo.querySelectorAll("h2, h3");
+
+    titulos.forEach(titulo => {
+      const texto = titulo.textContent.trim();
+
+      let id = texto
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+
+      // Evita IDs duplicados
+      let original = id;
+      let contador = 2;
+
+      while (document.getElementById(id)) {
+        id = `${original}-${contador++}`;
+      }
+
+      titulo.id = id;
+    });
+
+
+
+  } catch (erro) {
+    console.error(erro);
+    artigo.innerHTML = "<p>Erro ao carregar o artigo.</p>";
+  }
+}
