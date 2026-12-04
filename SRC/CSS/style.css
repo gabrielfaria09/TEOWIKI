@@ -1,580 +1,570 @@
-/*Definições universais de fonte e tipo de rolagem*/
-
+/* TEOWIKI — CSS */
+:root{
+    --brown-dark:#2f1b10;
+    --brown-medium:#4A2E1B;
+    --brown-light:#806150;
+    --gold:#D4AF37;
+    --background:#FDFBF7;
+    --card:#FAF0E1;
+    --text:#4A2E1B;
+    --muted:#806150
+}
 html{
-  scroll-behavior: smooth;
-  font-family: 'Georgia', 'Times New Roman', serif;
+    scroll-behavior:smooth;
+    scroll-padding-top:90px
 }
-
-
-* {
-  box-sizing: border-box;
+body{
+    margin:0;
+    background:linear-gradient(#FDFBF7 0%,#FDFBF7 55%,#dec5a8 100%);
+    color:var(--text);
+    font-family:Georgia,"Times New Roman",serif
 }
-
 #ProgressBar{
-  position: fixed;
-  top: 0;
-  height: 5px;
-  width: 100%;
-  background-color: #f7efe6;
-  z-index: 999;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1100;
+    width:100%;
+    height:5px;
+    background:#f7efe6
 }
-
 #RealProgress{
-  height: 100%;
-  background-color: #D4AF37;
-  border-radius: 5px;
-  width: 0%;
+    width:0%;
+    height:100%;
+    border-radius:5px;
+    background:var(--gold)
 }
-
-/*Estilização da barra de navegação principal*/
-
-nav{
-  position: fixed;
-  top: 5px;
-  left: 0;
-  width: 100%;
-  min-height: 64px;
-  height: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  background: #2f1b10;
-  box-shadow: 0 8px 24px rgba(74, 46, 27, 0.35);
+.site-header{
+    background:linear-gradient(snow,whitesmoke)
 }
-
-/*Estilização dos links da barra de navegação e dos demais links*/
-
-nav a:link,nav a:visited, aside a:link, aside a:visited, .Conteúdo a:link, .Conteúdo a:visited {
-  color: #fff8ed;
-  text-decoration:none;
-  text-shadow: none;
-  letter-spacing: 0.2rem;
-  text-shadow: 1px 1px #D4AF37;
-  padding: 0.35rem 0.55rem;
-  border-radius: 0.35rem;
+.brand h1{
+    color:var(--brown-medium);
+    font-family:"Palatino Linotype","Book Antiqua",Palatino,serif;
+    font-size:clamp(2.5rem,5vw,4rem);
+    letter-spacing:.2em
 }
-
-.Complementos a:link, .Complementos a:visited{
-  text-decoration: none;
-  letter-spacing: 0.2rem;
-  color: saddlebrown;
-  text-shadow: 1px 1px #D4AF37;
+.brand img,#imagem1{
+    width:110px;
+    height:110px;
+    object-fit:contain
 }
-
-nav a:hover,
-aside a:hover,
-.Conteúdo a:hover,
-.Complementos a:hover,
-.Artigos a:hover {
-  background: rgba(212, 175, 55, 0.18);
-  text-shadow: none;
+.site-header p,.site-slogan{
+    margin-top:1rem;
+    color:var(--brown-medium);
+    font-size:1.2rem;
+    letter-spacing:.08em
 }
-
-/* Botão de mudar tema */
-#tema {
-  background: transparent;
-  border: 1px solid #D4AF37;
-  color: #D4AF37;
-  padding: 0.35rem 0.65rem;
-  border-radius: 0.35rem;
-  cursor: pointer;
-  font-family: inherit;
-  transition: all 0.3s ease;
+.site-navbar{
+    position:sticky;
+    top:5px;
+    z-index:1000;
+    min-height:64px;
+    padding:.7rem 0;
+    background:var(--brown-dark);
+    box-shadow:0 8px 24px rgba(74,46,27,.35)
 }
-
-#tema:hover {
-  background: #D4AF37;
-  color: #2f1b10;
+.site-navbar .navbar-brand,.home-page .navbar-brand{
+    color:var(--gold);
+    font-family:"Palatino Linotype",Palatino,serif;
+    font-size:1.5rem;
+    letter-spacing:.12em
 }
-
-/*Estilização da logotipo presente na barra de navegação*/
-
-.Título{
-  position: fixed;
-  top: -10px;
-  left: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
-  color: #D4AF37;
+.site-navbar .navbar-brand:hover,.home-page .navbar-brand:hover{
+    color:#f0d77d
 }
-
-/*Barra de navegação secundária presente nos artigos*/
-
-aside{
-  position: fixed;
-  top: 64px;
-  left: 0;
-  width: 100%;
-  height: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-  background-color: #1f120b;
-  box-shadow: 0 8px 20px rgba(74, 46, 27, 0.25);
-  color: #f7efe6;
+.site-navbar .nav-link,.home-page .navbar-nav .nav-link{
+    padding:.55rem .75rem;
+    color:#fff8ed;
+    transition:.3s
 }
-
-aside a.ativo {
-  background: rgba(212, 175, 55, 0.4); /* Usa a cor dourada do seu tema para destacar */
-  text-shadow: none;
-  font-weight: bold;
+.site-navbar .nav-link:hover,.home-page .navbar-nav .nav-link:hover{
+    color:var(--gold);
+    background:rgba(212,175,55,.18);
+    border-radius:.35rem
 }
-
-nav,
-aside {
-  padding: 0.5rem 1rem;
-  flex-wrap: wrap;
+#tema,.home-page .theme-button{
+    padding:.4rem .8rem;
+    border:1px solid var(--gold);
+    border-radius:.35rem;
+    background:transparent;
+    color:var(--gold);
+    font-family:inherit;
+    cursor:pointer;
+    transition:.3s
 }
-
-/*Estilização dos links presentes no corpo da página*/
-
-.Conteúdo a:link, .Conteúdo a:visited {
-  color: sienna;
-  text-decoration:none;
-  letter-spacing: 0.2rem;
-  font-size: 2rem;
-  text-shadow: 1px 1px snow, 2px 2px saddlebrown;
+#tema:hover,.home-page .theme-button:hover{
+    background:var(--gold);
+    color:var(--brown-dark)
 }
-
-/*Estilização do fundo da página e do posicionamento dos itens*/
-
-body {
-  background: linear-gradient( #FDFBF7 0%, #FDFBF7 45%, #dec5a8 100%);
-  color: saddlebrown;
-  place-items: center;
-  padding:5rem 2rem 2rem 2rem;
+/* Página inicial */
+.home-page{
+    background:linear-gradient(#FDFBF7 0%,#FDFBF7 55%,#dec5a8 100%);
+    color:var(--brown-medium)
 }
-
-/*Estilização do conteúdo principal, a seção central ao meio do body*/
-
-main, header {
-  width: 100%;
-  max-width: 1100px;
-  background: linear-gradient(snow, whitesmoke);
-    box-shadow: 0 15px 60px saddlebrown;
+.home-page .site-header{
+    width:100%;
+    max-width:none;
+    padding:3rem 1rem 2.5rem;
+    box-shadow:none
 }
-
-/*Estilização da logotipo completa, a que está dentro do main*/
-
-header {
-  padding: 4rem 3rem 4rem 3rem;
-  text-align: center;
-  background: linear-gradient(snow, whitesmoke);
+.home-page .brand h1{
+    font-size:clamp(2.5rem,6vw,5rem)
 }
-
-/*Estilização do título da logo*/
-
-header h1{
-  font-size: 5rem;
-  letter-spacing: 0.3em;
-  line-height: 1.05;
-  margin-bottom: 1rem;
-  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
-  color: #4A2E1B;
+.home-page #imagem1{
+    width:130px;
+    height:130px
 }
-
-/*Estilização do slogan da logo*/
-
-header p {
-  font-size: 2rem;
-  margin: 1.5rem 1rem 0rem 1rem;
-  line-height: 1.85;
-  color: #4A2E1B;
-  letter-spacing: 0.08em;
-  padding: 1rem 4rem 1rem 4rem;
+.home-page .site-slogan{
+    margin:1.5rem 0 0;
+    font-size:clamp(1rem,2.5vw,1.5rem)
 }
-
-/*Espaçamento entre a imaqem e o título */
-
-.Logotipo{
-  display: flex;
-  justify-content: center;
-  gap: 5rem;
+.home-page main{
+    width:100%;
+    max-width:none;
+    margin:0;
+    background:transparent;
+    box-shadow:none
 }
-
-/*Logotipo*/
-
-#imagem1{
-  width: 200px;
-  height: 200px;
+.home-page .home-content{
+    display:flex;
+    max-width:1150px;
+    flex-direction:column;
+    gap:2.5rem
 }
-
-/*Fundo e posicionamento interno das divs que comportam imagens*/
-
-figure{
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-around;
-  background: linear-gradient(to right, #3b2416, #7a4b2b);
-  padding: 20px;
-  border-radius:1rem;
-  gap: 1rem;
+.home-page .home-card{
+    padding:clamp(1.5rem,4vw,3.5rem);
+    border:1px solid #e4cfb4;
+    border-radius:1rem;
+    background:var(--card);
+    box-shadow:0 12px 30px rgba(74,46,27,.1);
+    scroll-margin-top:100px
 }
-
-/*Bordas e transições de largura das imagens*/
-
-figure img{
-  border-radius:1rem;
-  border:2px solid antiquewhite;
-  width: 300px;
-  height: 300px;
-  transition: width 2s;
-  object-fit: cover;
+.home-page .home-card h2{
+    margin-bottom:1.2rem;
+    color:var(--brown-light);
+    font-family:"Palatino Linotype",Palatino,serif;
+    font-size:clamp(1.8rem,3vw,2.5rem);
+    letter-spacing:.04em
 }
-
-/*Transição passando o mouse*/
-
-figure img:hover {
-  width: 360px;
+.home-page .home-card p{
+    color:var(--brown-medium);
+    font-size:1.1rem;
+    line-height:1.9
 }
-
-/*Legenda das imagens*/
-
-#Legenda{
-  display: flex;
-  justify-content: center;
-  font-size: 1.5rem;
-  text-decoration: underline;
+.home-page .section-label{
+    display:inline-block;
+    margin-bottom:.7rem;
+    color:#96702d;
+    font-size:.8rem;
+    font-weight:bold;
+    letter-spacing:.18em
 }
-
-/*Botão flutuante WhatsApp, e botões fixos*/
-
-#compartilhar{
-  position: fixed;
-  bottom: 30px;
-  right: 30px;
+.home-page .image-gallery{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:.8rem;
+    padding:.8rem;
+    border-radius:.8rem;
+    background:linear-gradient(to right,#3b2416,#7a4b2b)
 }
-
-#compartilhar img{
-  height: 50px;
-  width: 50px;
-  transition: transform 0.3s;
+.home-page .image-gallery img{
+    width:100%;
+    height:230px;
+    border:2px solid antiquewhite;
+    border-radius:.6rem;
+    object-fit:cover;
+    transition:transform .3s
 }
-
-#compartilhar img:hover{
-  transform: scale(1.1);
+.home-page .image-gallery img:hover{
+    transform:scale(1.035)
 }
-
-#whatFixo{
-  height: 50px;
-  width: 50px;
+.home-page .image-caption{
+    margin-top:.8rem;
+    color:var(--brown-light);
+    font-size:.9rem!important;
+    font-style:italic;
+    text-align:center
 }
-
-#insta{
-  height: 50px;
-  width: 50px;
+.home-page .articles-link{
+    display:inline-block;
+    margin-top:.8rem;
+    padding:.75rem 1.1rem;
+    border:1px solid var(--brown-medium);
+    border-radius:.4rem;
+    color:var(--brown-medium);
+    font-size:1rem;
+    text-decoration:none;
+    transition:.3s
 }
-
-/*Seção que comporta os articles, que subdividem a página*/
-
-section {
-  display: flex;
-  flex-direction: column;
-  gap: 3rem;
-  padding: 2rem 1.5rem 3rem 1.5rem;
+.home-page .articles-link:hover{
+    border-color:var(--gold);
+    background:var(--brown-dark);
+    color:var(--gold)
 }
-
-/*Estilização dos quadrados que possuem o conteúdo do site*/
-
-article {
-  background: antiquewhite;
-  border-radius: 1.5rem;
-  padding: 4rem;
-  box-shadow: 0 16px 32px lightgray;
+.home-page .articles-link span{
+    margin-left:.4rem
 }
-
-article h2 {
-  margin-bottom: 0.75rem;
-  color: #806150;
-  font-size: 2.5rem;
-  letter-spacing: 0.08em;
+.home-page .decorative-line{
+    width:6rem;
+    height:4px;
+    margin:1rem auto;
+    border-radius:10px;
+    background:linear-gradient(to right,sienna,var(--gold))
 }
-
-article p {
-  color: saddlebrown;
-  line-height: 1.8;
-  font-size: 1.5rem;
+.home-page #compartilhar{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    z-index:1001
 }
-
-.Barradecorativa {
-  width: 6rem;
-  height: 0.25rem;
-  margin: 1.5rem auto 0rem;
-  background: linear-gradient(to right, sienna, saddlebrown);
-  border-radius: 1000px;
+.home-page #compartilhar img{
+    width:48px;
+    height:48px
 }
-
-/*Estilização das listas com tópicos*/
-
-#Lista{
-  display: flex;
-  flex-direction:row;
-  font-size: 1.5rem;
-  gap: 2rem;
-  padding: 1rem;
-  line-height: 1.8;
-  border-radius: 5px;
-  background: linear-gradient(to right, #3b2416, #7a4b2b);
-  color: antiquewhite;
-  padding: 1.5rem;
-  border-radius: 1.5rem;
-  margin: 2rem;
+/* Catálogo dinâmico */
+#catalogo-artigos{
+    width:min(100% - 2rem,1150px);
+    margin:3rem auto;
+    color:var(--brown-medium)
 }
-
-/*Seção final do site, com contatos*/
-
-footer{
-  place-items: center;
-  flex-wrap: wrap;
-  font-size: 2rem;
-  padding-bottom: 2rem;
+#catalogo-artigos>section{
+    margin-bottom:3.5rem!important
 }
-
-/*Links e conteúdos adicionais no final*/
-
-.Complementos{
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  font-size: 2rem;
-  padding: 2rem;
+#catalogo-artigos>section>h2{
+    margin:0 0 1.5rem;
+    padding-bottom:.75rem;
+    border-bottom:2px solid #d9c2a6;
+    color:var(--brown-dark);
+    font-family:"Palatino Linotype",Palatino,serif;
+    font-size:clamp(1.7rem,3vw,2.3rem);
+    text-align:center
 }
-
-/*Article mais chamativo*/
-
-.Artigos{
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: antiquewhite;
-  border: 1px solid #dcb386;
-  border-radius: 1.5rem;
-  padding: 4rem;
-  box-shadow: 0 4px 16px rgba(74, 46, 27, 0.1);
-  font-size: 2rem;
+#catalogo-artigos .row{
+    justify-content:center
 }
-
-/*Links do final da página*/
-
-.Artigos a{
-  color: sienna;
-  text-decoration:underline;
-  letter-spacing: 0.2rem;
-  text-shadow: 1px 1px snow, 2px 2px saddlebrown;
+#catalogo-artigos .card{
+    height:100%;
+    overflow:hidden;
+    border:1px solid #e4cfb4;
+    border-radius:.9rem;
+    background:var(--card);
+    box-shadow:0 8px 22px rgba(74,46,27,.09);
+    transition:transform .25s,box-shadow .25s
 }
-
-
-/*Estilização do conteúdo interno do footer*/
-
-.Contatos{
-  display: flex;
-  justify-content: center;
-  gap: 3rem;
-  font-size: 1.25rem;
+#catalogo-artigos .card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 14px 28px rgba(74,46,27,.16)
 }
-
-/*Acessibilidade e responsividade ao focus (uso do tab)*/
-
-a:focus-visible,
-button:focus-visible,
-img:focus-visible {
-  outline: 3px solid #0b5fff;
-  outline-offset: 4px;
-  border-radius: 0.35rem;
+#catalogo-artigos .card-body{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:1.5rem
 }
-
-/*Responsividade em telas menores*/
-
-@media (max-width: 1200px) {
-  body {
-    padding: 7.5rem 1rem 1.5rem 1rem;
-  }
-  aside {
-    top: 98px;
-  }
-
-  .Título {
-    position: static;
-    width: 100%;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .Título h1 {
-    margin: 0;
-  }
-
-  nav a,
-  aside a {
-    font-size: 0.9rem;
-  }
-
-  header {
-    padding: 2.5rem 1rem;
-  }
-
-  header h1 {
-    font-size: 3rem;
-    letter-spacing: 0.14em;
-  }
-
-  header p {
-    font-size: 1.25rem;
-    padding: 0;
-    margin: 1rem 0 0;
-  }
-
-  .Logotipo,
-  .Contatos,
-  .Complementos {
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    text-align: center;
-  }
-
-  article,
-  .Artigos {
-    padding: 2rem 1.25rem;
-    border-radius: 0.75rem;
-  }
-
-  article h2 {
-    font-size: 2rem;
-  }
-
-  article p,
-  #Lista {
-    font-size: 1.15rem;
-  }
-
-  #Lista {
-    flex-direction: column;
-    margin: 1rem 0;
-  }
+#catalogo-artigos .card-title{
+    margin-bottom:.8rem;
+    color:var(--brown-dark);
+    font-family:"Palatino Linotype",Palatino,serif;
+    font-size:1.35rem
 }
-
-@media (max-width: 767px) {
-  body {
-    padding: 7.5rem 0.5rem 1rem 0.5rem;
-  }
-
-  nav,
-  aside {
-    gap: 0.35rem;
-    padding: 0.45rem;
-  }
-
-  aside {
-    top: 120px;
-  }
-
-  nav a,
-  aside a {
-    font-size: 0.5rem;
-    letter-spacing: 0;
-  }
-
-  .Título{
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  #tema {
-    font-size: 0.8rem;
-    padding: 0.25rem 0.5rem;
-  }
-
-  section {
-    padding: 1rem 0.75rem 2rem;
-  }
-
-  header h1 {
-    font-size: 2.25rem;
-  }
-
-  #imagem1 {
-    width: 140px;
-    height: 140px;
-  }
-
-  figure {
-    padding: 0.75rem;
-  }
-
-  img {
-    max-width: 150px;
-    width: 100%;
-    height: auto;
-  }
-
-  .Conteúdo a:link,
-  .Conteúdo a:visited,
-  .Complementos,
-  .Artigos {
-    font-size: 1.2rem;
-  }
-
-  footer{
-    font-size: 1rem;
-    justify-content: center;
-    align-items: center;
-  }
+#catalogo-artigos .card-text{
+    flex-grow:1;
+    color:var(--brown-light);
+    line-height:1.7
 }
-
- /* TEMA ESCURO (Sobrescrevendo as cores padrão)*/
-body.dark-mode {
-  background: linear-gradient(#100a06 0%, #170e08 45%, #26160d 100%);
-  color: #f2e3d5;
+#catalogo-artigos .btn-primary{
+    margin-top:1rem;
+    border:1px solid var(--brown-dark);
+    border-radius:.4rem;
+    background:var(--brown-dark);
+    color:#fff8ed;
+    font-family:Georgia,"Times New Roman",serif;
+    transition:.25s
 }
-
-body.dark-mode main,
-body.dark-mode header {
-  background: linear-gradient(#1f120b, #190e08);
-  box-shadow: 0 15px 60px #000000;
+#catalogo-artigos .btn-primary:hover{
+    border-color:var(--gold);
+    background:var(--gold);
+    color:var(--brown-dark)
 }
-
-body.dark-mode header h1,
-body.dark-mode header p {
-  color: #dcb386;
+/* Página de leitura */
+.table-of-contents{
+    position:sticky;
+    top:100px;
+    display:flex;
+    flex-direction:column;
+    gap:.8rem;
+    padding:1.5rem;
+    border-left:4px solid var(--gold);
+    border-radius:.5rem;
+    background:var(--card);
+    box-shadow:0 8px 20px rgba(74,46,27,.08)
 }
-
-body.dark-mode article,
-body.dark-mode .Artigos {
-  background: #2a190e;
-  box-shadow: 0 16px 32px #120a05;
+.table-of-contents h2{
+    margin-bottom:.5rem;
+    color:var(--brown-medium);
+    font-size:1.25rem
 }
-
-body.dark-mode article h2 {
-  color: #dcb386;
+.table-of-contents a{
+    color:var(--brown-light);
+    text-decoration:none;
+    transition:.2s
 }
-
-body.dark-mode article p {
-  color: #f2e3d5;
+.table-of-contents a:hover{
+    color:var(--brown-dark);
+    text-decoration:underline
 }
-
-body.dark-mode nav {
-  background: #120a05;
+.article-container{
+    padding:clamp(1.5rem,4vw,3.5rem);
+    border:1px solid #e4cfb4;
+    border-radius:1rem;
+    background:var(--card);
+    box-shadow:0 12px 30px rgba(74,46,27,.1)
 }
-
-body.dark-mode header h1 {
-  color: #D4AF37;
+.article-header{
+    margin-bottom:2.5rem;
+    padding-bottom:1.5rem;
+    border-bottom:1px solid #d9c2a6
 }
-
-body.dark-mode header p {
-  color: #f2e3d5;
+.article-header span{
+    color:#96702d;
+    font-size:.8rem;
+    font-weight:bold;
+    letter-spacing:.2em
 }
-
-/* Ajuste da logo (imagem) para não sumir no fundo escuro */
-body.dark-mode .Logotipo,
-body.dark-mode #imagem1 {
-  mix-blend-mode: normal; /* Remove a mistura multiply para a imagem reaparecer */
-  filter: brightness(1.2); /* Deixa a imagem ligeiramente mais vívida no fundo escuro */
+.article-header h2{
+    margin-top:.8rem;
+    color:var(--brown-dark);
+    font-family:"Palatino Linotype",Palatino,serif;
+    font-size:clamp(2rem,4vw,3rem)
+}
+.article-header p{
+    color:var(--muted);
+    font-size:1rem
+}
+.markdown-content{
+    color:var(--text);
+    font-size:1.08rem;
+    line-height:1.9
+}
+.markdown-content h1,.markdown-content h2,.markdown-content h3{
+    margin:2.5rem 0 1rem;
+    color:var(--brown-light);
+    font-family:"Palatino Linotype",Palatino,serif;
+    line-height:1.3
+}
+.markdown-content h1{
+    font-size:2.3rem
+}
+.markdown-content h2{
+    font-size:2rem
+}
+.markdown-content h3{
+    font-size:1.5rem
+}
+.markdown-content p{
+    margin-bottom:1.4rem
+}
+.markdown-content strong{
+    color:var(--brown-dark)
+}
+.markdown-content em{
+    color:#795638
+}
+.markdown-content ul,.markdown-content ol{
+    margin-bottom:1.8rem;
+    padding-left:1.8rem
+}
+.markdown-content li{
+    margin-bottom:.8rem;
+    padding-left:.3rem
+}
+.markdown-content blockquote{
+    margin:2rem 0;
+    padding:1rem 1.5rem;
+    border-left:4px solid var(--gold);
+    background:rgba(212,175,55,.1);
+    color:var(--brown-light)
+}
+.markdown-content hr{
+    margin:2.5rem 0;
+    border-color:#d9c2a6
+}
+.markdown-content img{
+    display:block;
+    max-width:100%;
+    max-height:500px;
+    margin:2rem auto .7rem;
+    border:3px solid antiquewhite;
+    border-radius:.8rem;
+    object-fit:contain;
+    box-shadow:0 8px 20px rgba(74,46,27,.15)
+}
+.markdown-content p:has(>img)+p{
+    margin-bottom:2rem;
+    color:var(--muted);
+    font-size:.9rem;
+    font-style:italic;
+    text-align:center
+}
+.markdown-content a{
+    color:#79502e;
+    text-decoration-color:var(--gold)
+}
+.markdown-content a:hover{
+    color:var(--brown-dark)
+}
+.markdown-content pre{
+    overflow-x:auto;
+    padding:1.2rem;
+    border-radius:.6rem;
+    background:var(--brown-dark);
+    color:#f7efe6
+}
+.markdown-content code{
+    color:#8a572e
+}
+.markdown-content pre code{
+    color:inherit
+}
+/* Rodapé e mensagens */
+.site-footer{
+    margin-top:3rem;
+    background:var(--brown-dark);
+    color:#f7efe6
+}
+.site-footer h2{
+    color:var(--gold);
+    font-family:"Palatino Linotype",Palatino,serif
+}
+.site-footer p{
+    margin-bottom:.6rem
+}
+.site-footer img,.social-links img{
+    width:42px;
+    height:42px;
+    object-fit:contain;
+    transition:transform .3s
+}
+.social-links img:hover{
+    transform:scale(1.12)
+}
+.footer-note{
+    color:#d6c4b2;
+    font-size:.85rem!important
+}
+.error-message{
+    padding:1rem;
+    border-left:4px solid #a33;
+    background:#f8e5e5;
+    color:#7b2222
+}
+/* Tema escuro */
+body.dark-mode{
+    background:linear-gradient(#100a06,#26160d);
+    color:#f2e3d5
+}
+body.dark-mode .site-header{
+    background:#1f120b
+}
+body.dark-mode .brand h1,body.dark-mode .site-header p,body.dark-mode .home-page .site-slogan{
+    color:#f2e3d5
+}
+body.dark-mode .home-card,body.dark-mode .article-container,body.dark-mode .table-of-contents,body.dark-mode #catalogo-artigos .card{
+    border-color:#513522;
+    background:#2a190e
+}
+body.dark-mode .home-card h2,body.dark-mode .article-header h2,body.dark-mode .table-of-contents h2,body.dark-mode .markdown-content h1,body.dark-mode .markdown-content h2,body.dark-mode .markdown-content h3,body.dark-mode .markdown-content strong,body.dark-mode #catalogo-artigos .card-title{
+    color:#dcb386
+}
+body.dark-mode .home-card p,body.dark-mode .article-header p,body.dark-mode .markdown-content,body.dark-mode .table-of-contents a,body.dark-mode #catalogo-artigos .card-text{
+    color:#f2e3d5
+}
+body.dark-mode .section-label{
+    color:var(--gold)
+}
+body.dark-mode .image-caption{
+    color:#dcb386
+}
+body.dark-mode .articles-link{
+    border-color:var(--gold);
+    color:var(--gold)
+}
+body.dark-mode .articles-link:hover{
+    background:var(--gold);
+    color:var(--brown-dark)
+}
+body.dark-mode .article-header{
+    border-color:#513522
+}
+body.dark-mode .markdown-content em,body.dark-mode .markdown-content a{
+    color:#e2bd81
+}
+body.dark-mode .markdown-content img{
+    border-color:#60442d
+}
+body.dark-mode .markdown-content blockquote{
+    background:rgba(212,175,55,.12);
+    color:#f2e3d5
+}
+body.dark-mode #catalogo-artigos>section>h2{
+    border-color:#60442d;
+    color:#dcb386
+}
+body.dark-mode #catalogo-artigos .btn-primary{
+    border-color:var(--gold);
+    background:var(--gold);
+    color:var(--brown-dark)
+}
+/* Ajustes responsivos */
+@media(max-width:991px){
+    .home-page .navbar-nav{
+        align-items:stretch!important;
+        padding-top:1rem
+    }
+    .home-page .theme-button{
+        margin-top:.5rem
+    }
+    .home-page .image-gallery img{
+        height:200px
+    }
+    .table-of-contents{
+        position:static
+    }
+}
+@media(max-width:576px){
+    .home-page .site-header{
+        padding:2rem 1rem
+    }
+    .home-page #imagem1,.brand img{
+        width:80px;
+        height:80px
+    }
+    .home-page .brand{
+        gap:1rem!important
+    }
+    .home-page .site-slogan,.site-header p{
+        font-size:1rem
+    }
+    .home-page .image-gallery img{
+        height:150px
+    }
+    .home-page #compartilhar{
+        right:15px;
+        bottom:15px
+    }
+    .article-container{
+        padding:1.3rem
+    }
+    .markdown-content{
+        font-size:1rem
+    }
+    .markdown-content h1{
+        font-size:1.9rem
+    }
+    .markdown-content h2{
+        font-size:1.65rem
+    }
+    .markdown-content h3{
+        font-size:1.3rem
+    }
 }

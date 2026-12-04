@@ -1,0 +1,26 @@
+
+{
+  "artigos": [
+    {
+      "id": "teologia",
+      "titulo": "O que é teologia?",
+      "categoria": "Fundamentos da Teologia",
+      "descricao": "Conheça a origem, a história e as subdivisões da teologia.",
+      "arquivo": "../ARTICLES/teologia.md"
+    },
+    {
+      "id": "aplicacoes",
+      "titulo": "Aplicações da Teologia",
+      "categoria": "Aplicações da Teologia",
+      "descricao": "Conheça as aplicações antigas e atuais da teologia.",
+      "arquivo": "../ARTICLES/aplicacoes.md"
+    },
+    {
+      "id": "centrosreligiosos",
+      "titulo": "Centros de Estudo e Centros Religiosos",
+      "categoria": "Instituições Teológicas",
+      "descricao": "Entenda o papel dos centros acadêmicos e religiosos.",
+      "arquivo": "../ARTICLES/centrosreligiosos.md"
+    }
+  ]
+}
