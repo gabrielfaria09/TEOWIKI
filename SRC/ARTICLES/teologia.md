@@ -5,13 +5,13 @@ A palavra teologia tem origem no grego antigo, sendo a junção de dois termos: 
 
 No entanto, o conceito vai muito além de tentar "explicar" uma divindade. A teologia é a investigação sistemática e rigorosa das crenças religiosas, das escrituras sagradas, da tradição, da moral e da experiência humana com o sagrado. Ela busca compreender como o divino se relaciona com o universo e com a humanidade.
 
-![Representação da variedade de crenças religiosas](../ASSETS/Images/imagem_2_teologia.png)
+![Representação da variedade de crenças religiosas](../ASSETS/IMAGES/TEOLOGIA/imagem_1_intro.png)
 
-![Representação de pecados em contexto religioso](../ASSETS/Images/imagem_3_teologia.webp)
+![Representação de pecados em contexto religioso](../ASSETS/IMAGES/TEOLOGIA/imagem_2_intro.webp)
 
 *Variedade de crenças religiosas e tipos de pecados envolvidos nelas.*
 
-![A Criação de Adão, de Michelangelo](../ASSETS/Images/imagem_4_teologia.png)
+![A Criação de Adão, de Michelangelo](../ASSETS/IMAGES/TEOLOGIA/imagem_3_intro.png)
 
 *Famosa imagem de Michelangelo que evidencia a visão renascentista da relação entre Deus e o homem.*
 
@@ -33,7 +33,7 @@ Durante a Idade Média, a teologia atingiu o seu ápice acadêmico com o movimen
 
 O maior nome desse período foi Tomás de Aquino. Em sua obra-prima, a *Summa Theologiae*, Aquino utilizou a filosofia de Aristóteles para criar um sistema lógico que harmonizava a fé cristã com a razão humana. Ele defendia que a razão e a revelação divina não se contradizem, mas se completam.
 
-![Tomás de Aquino](../ASSETS/Images/imagem_5_teologia.webp)
+![Tomás de Aquino](../ASSETS/IMAGES/TEOLOGIA/imagem_4_intro.webp)
 
 *Tomás de Aquino, o maior nome da Escolástica, que harmonizou a fé cristã com a razão humana.*
 
@@ -45,7 +45,7 @@ No século XVI, a Reforma Protestante, liderada por figuras como Martinho Lutero
 
 Na era moderna, a teologia continuou a evoluir, incorporando insights de outras disciplinas como a psicologia, a sociologia e as ciências naturais. O diálogo inter-religioso também se tornou uma área importante de estudo teológico, promovendo a compreensão entre diferentes tradições religiosas.
 
-![Martinho Lutero](../ASSETS/Images/imagem_6_teologia.png)
+![Martinho Lutero](../ASSETS/IMAGES/TEOLOGIA/imagem_5_intro.png)
 
 *Lutero, pioneiro e um dos autores da Reforma Protestante.*
 

@@ -20,8 +20,8 @@ Nesses espaços, a teologia é vivida através de rituais, liturgias, celebraç�
 - **Templos e Igrejas:** Servem como locais de culto, oração e celebração dos sacramentos. Eles são fundamentais para a prática da fé, oferecendo um espaço para a comunidade se reunir, refletir e fortalecer seus laços espirituais.
 - **Mosteiros e Conventos:** Esses centros são dedicados à vida contemplativa e à preservação de tradições religiosas específicas. Eles oferecem um ambiente de retiro, estudo e meditação, permitindo que os indivíduos aprofundem sua compreensão teológica e espiritual.
 
-![Mosteiro religioso](../ASSETS/Images/imagem_2_centros.jpg)
-![Convento religioso](../ASSETS/Images/imagem_3_centros.jpg)
+![Mosteiro religioso](../ASSETS/IMAGES/CENTROS/imagem_1_centros.jpg)
+![Convento religioso](../ASSETS/IMAGES/CENTROS/imagem_2_centros.jpg)
 
 *Imagens de um mosteiro e de um convento.*
 

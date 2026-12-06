@@ -10,18 +10,18 @@ Nos períodos antigo e medieval, a teologia não estava isolada das outras esfer
 - **Educação e Filosofia:** As instituições de ensino, como as universidades medievais, eram centradas na teologia. Filósofos como Santo Agostinho e Tomás de Aquino integraram a filosofia grega com a doutrina cristã, influenciando profundamente o pensamento ocidental.
 - **Arte e Cultura:** A teologia inspirou uma vasta gama de expressões artísticas, desde catedrais góticas até obras-primas da pintura renascentista, todas carregando simbolismos religiosos profundos.
 
-![Catedral com arquitetura gótica](../ASSETS/Images/imagem_2_aplicacoes.jpg)
-![Catedral com arquitetura gótica](../ASSETS/Images/imagem_3_aplicacoes.jpg)
+![Catedral com arquitetura gótica](../ASSETS/IMAGES/APLICACOES/imagem_1_aplicacoes.jpg)
+![Catedral com arquitetura gótica](../ASSETS/IMAGES/APLICACOES/imagem_2_aplicacoes.jpg)
 
 *Arquitetura gótica de duas catedrais.*
 
-![Representação de Santo Agostinho](../ASSETS/Images/imagem_4_aplicacoes.jpg)
-![Representação de São Tomás de Aquino](../ASSETS/Images/imagem_5_aplicacoes.webp)
+![Representação de Santo Agostinho](../ASSETS/IMAGES/APLICACOES/imagem_3_aplicacoes.jpg)
+![Representação de São Tomás de Aquino](../ASSETS/IMAGES/APLICACOES/imagem_4_aplicacoes.jpg)
 
 *Representação de Santo Agostinho e São Tomás de Aquino.*
 
-![Vitral religioso colorido](../ASSETS/Images/imagem_6_aplicacoes.jpg)
-![Mosaico religioso artístico](../ASSETS/Images/imagem_7_aplicacoes.jpg)
+![Vitral religioso colorido](../ASSETS/IMAGES/APLICACOES/imagem_5_aplicacoes.jpg)
+![Mosaico religioso artístico](../ASSETS/IMAGES/APLICACOES/imagem_6_aplicacoes.jpg)
 
 *Vitrais e mosaicos artísticos.*
 

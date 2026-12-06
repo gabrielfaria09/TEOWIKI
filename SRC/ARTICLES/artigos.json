@@ -2,9 +2,9 @@
 {
   "artigos": [
     {
-      "id": "teologia",
+      "id": "introducaoTeologia",
       "titulo": "O que é teologia?",
-      "categoria": "Fundamentos da Teologia",
+      "categoria": "Introdução à Teologia",
       "descricao": "Conheça a origem, a história e as subdivisões da teologia.",
       "arquivo": "../ARTICLES/teologia.md"
     },
@@ -16,11 +16,18 @@
       "arquivo": "../ARTICLES/aplicacoes.md"
     },
     {
-      "id": "centrosreligiosos",
+      "id": "centrosReligiosos",
       "titulo": "Centros de Estudo e Centros Religiosos",
       "categoria": "Instituições Teológicas",
       "descricao": "Entenda o papel dos centros acadêmicos e religiosos.",
-      "arquivo": "../ARTICLES/centrosreligiosos.md"
+      "arquivo": "../ARTICLES/centrosReligiosos.md"
+    },
+    {
+      "id": "origemCristianismo",
+      "titulo": "Introdução a história do Cristianismo",
+      "categoria": "História Cristã",
+      "descricao": "Conheça a origem do Cristianismo e seus alicerces.",
+      "arquivo": "../ARTICLES/origemCristianismo.md"
     }
   ]
 }
