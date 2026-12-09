@@ -28,6 +28,13 @@
       "categoria": "História Cristã",
       "descricao": "Conheça a origem do Cristianismo e seus alicerces.",
       "arquivo": "../ARTICLES/origemCristianismo.md"
+    },
+    {
+      "id": "igrejaAntioquia",
+      "titulo": "A primeira Igreja cristã",
+      "categoria": "História Cristã",
+      "descricao": "Adentre o primeiro local onde os reunidos se chamavam de 'cristãos'.",
+      "arquivo": "../ARTICLES/igrejaAntioquia.md"
     }
   ]
 }

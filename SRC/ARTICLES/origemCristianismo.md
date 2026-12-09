@@ -1,5 +1,5 @@
 
-# A Origem do Cristianismo: Do Judaísmo do Século I à Religião Oficial de Roma
+## Do Judaísmo do Século I à Religião Oficial de Roma
 
 O cristianismo nasceu no **século I d.C.** na província romana da Judeia, a partir da vida, dos ensinamentos e da morte de **Jesus de Nazaré**. O que começou como um pequeno movimento reformista dentro do judaísmo transformou-se, ao longo de três séculos, na principal força religiosa do Império Romano e na base cultural do mundo ocidental.
 

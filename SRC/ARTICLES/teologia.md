@@ -1,5 +1,5 @@
 
-# O que é teologia
+## O que é teologia
 
 A palavra teologia tem origem no grego antigo, sendo a junção de dois termos: *theos* (Deus) e *logos* (estudo, palavra, razão). Em seu sentido mais literal, teologia significa o estudo sobre Deus ou o discurso racional sobre o divino.
 

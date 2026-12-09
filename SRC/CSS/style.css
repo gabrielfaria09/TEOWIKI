@@ -376,7 +376,8 @@ body{
 }
 .markdown-content li{
     margin-bottom:.8rem;
-    padding-left:.3rem
+    padding-left:.3rem;
+    overflow-wrap: anywhere;
 }
 .markdown-content blockquote{
     margin:2rem 0;
@@ -408,7 +409,8 @@ body{
 }
 .markdown-content a{
     color:#79502e;
-    text-decoration-color:var(--gold)
+    text-decoration-color:var(--gold);
+    overflow-wrap: anywhere;
 }
 .markdown-content a:hover{
     color:var(--brown-dark)
@@ -567,4 +569,15 @@ body.dark-mode #catalogo-artigos .btn-primary{
     .markdown-content h3{
         font-size:1.3rem
     }
+
+    .markdown-content ol,
+    .markdown-content ul {
+        padding-left: 1.2rem;
+    }
+
+    .markdown-content li {
+        padding-left: 0;
+        margin-bottom: 1rem;
+    }
+
 }
