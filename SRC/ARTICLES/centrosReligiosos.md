@@ -28,3 +28,9 @@ Nesses espaços, a teologia é vivida através de rituais, liturgias, celebraç�
 ## Conclusão
 
 A saúde de uma tradição religiosa depende do equilíbrio e do diálogo entre esses dois centros: Sem os centros religiosos, a teologia corre o risco de se tornar uma disciplina puramente intelectual, fria e distante das dores e aspirações humanas. Sem os centros de estudo, a prática religiosa pode facilmente decair no dogmatismo cego, no fundamentalismo ou na perda de suas raízes históricas originais. Quando interagem de forma saudável, os centros de estudo fornecem clareza textual, ética e histórica para que os centros religiosos possam atuar no mundo de forma consciente, enquanto a vivência prática das comunidades religiosas envia novos dilemas morais e existenciais para que os acadêmicos investiguem.
+
+## Referências bibliográficas
+
+1. GEERTZ, Clifford. *A interpretação das culturas*. Rio de Janeiro: LTC, 1989.
+
+2. DIEL, Paulo Fernando. As escolas dos mosteiros medievais: dinâmica social, didática e pedagogia. Educação Unisinos, São Leopoldo, v. 21, n. 3, p. 405-414, set./dez. 2017. DOI: doi.org. Disponível em: https://revistas.unisinos.br/index.php/educacao/article/view/edu.2017.213.14. Acesso em: 10 dez. 2026.

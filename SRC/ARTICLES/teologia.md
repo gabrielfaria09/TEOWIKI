@@ -62,3 +62,13 @@ Hoje, a teologia é um campo acadêmico vasto e plural, geralmente dividido em q
 - **Teologia Histórica:** Investiga como as doutrinas e o pensamento religioso evoluíram ao longo dos séculos, desde a antiguidade até os dias atuais.
 
 - **Teologia Prática (ou Pastoral):** Foca na aplicação dos conceitos teológicos no dia a dia das comunidades, englobando a ética, a liturgia, o aconselhamento e a ação social.
+
+## Referências bibliográficas
+
+1. MCGRATH, Alister E. *Teologia sistemática, histórica e filosófica: uma introdução à teologia cristã*. São Paulo: Shedd Publicações, 2005.
+
+2. AQUINO, Tomás de. *Suma Teológica*. São Paulo: Edições Loyola. Obra de referência para o pensamento escolástico e a relação entre fé e razão.
+
+3. GRUDEM, Wayne. *Teologia sistemática*. São Paulo: Vida Nova, 2008.
+
+4. UNIVERSIDADE CESUMAR. *Projeto pedagógico do curso de Teologia*. Disponível em: https://www.unicesumar.edu.br/presencial-londrina/wp-content/uploads/sites/118/2017/08/PPC-TEOLOGIA-LONDRINA.pdf. Acesso em: 10 dez. 2026.

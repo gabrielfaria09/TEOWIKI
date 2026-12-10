@@ -110,21 +110,21 @@ página consultada.
     capítulos 11--14, 15--18, 20--21 e 27--28.
 
 2.  **A BÍBLIA.** *A Igreja de Antioquia*. Disponível em:
-    <https://www.abiblia.org/ver.php?id=1764>. Acesso em: 9 dez. 2026.
+    https://www.abiblia.org/ver.php?id=1764. Acesso em: 9 dez. 2026.
 
-3.  **CROSSAIHUB.** *Paul's Missionary Journeys* \[Atlas das viagens
-    missionárias de Paulo\]. Disponível em:
-    <https://www.crossaihub.com/pt/atlas/reference/paul-missionary-journeys/>.
+3.  **CROSSAIHUB.** *Paul's Missionary Journeys* Atlas das viagens
+    missionárias de Paulo. Disponível em:
+    https://www.crossaihub.com/pt/atlas/reference/paul-missionary-journeys.
     Acesso em: 9 dez. 2026.
 
 4.  **GOT QUESTIONS.** *A igreja em Antioquia*. Disponível em:
-    <https://www.gotquestions.org/Portugues/igreja-em-Antioquia.html>.
+    https://www.gotquestions.org/Portugues/igreja-em-Antioquia.html.
     Acesso em: 9 dez. 2026.
 
 5.  **SEARA DE CRISTO.** *A Igreja de Antioquia*. Disponível em:
-    <https://www.searadecristo.com.br/portal/a-igreja-de-antioquia/>.
+    https://www.searadecristo.com.br/portal/a-igreja-de-antioquia.
     Acesso em: 9 dez. 2026.
 
 6.  **VATICANO.** *As viagens de São Paulo*. Disponível em:
-    <https://www.vatican.va/various/basiliche/san_paolo/po/san_paolo/viaggi.htm>.
+    https://www.vatican.va/various/basiliche/san_paolo/po/san_paolo/viaggi.htm.
     Acesso em: 9 dez. 2026.

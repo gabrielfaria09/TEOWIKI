@@ -37,3 +37,13 @@ Com o Iluminismo, a secularização e a separação entre Estado e Igreja, o pap
 ## Conclusão
 
 A trajetória da teologia mostra que ela deixou de ser uma disciplina de controle social para se tornar uma ciência de reflexão e mediação. Se no passado ela organizava o Estado e a ciência de cima para baixo, hoje ela atua de dentro para fora, oferecendo respostas éticas e existenciais para os dilemas de um mundo em rápida transformação. A teologia permanece relevante não por impor verdades absolutas à esfera pública, mas por lembrar a humanidade de suas perguntas mais profundas sobre propósito, justiça e transcendência.
+
+## Referências bibliográficas
+
+1. SANCHES, Mário Antônio. Bioética e teologia: diálogo entre mínimos e máximos. *Estudos Teológicos*, v. 51, n. 1, 2011. Disponível em: https://periodicos.est.edu.br/index.php/estudos_teologicos/article/view/185. Acesso em: 10 dez. 2026.
+
+2. ANJOS, Márcio Fabri dos. Bioética e Teologia em convergência de libertação. *Revista Encontros Teológicos*, v. 18, n. 2, 2003. Disponível em: https://doi.org/10.46525/ret.v18i2.479. Acesso em: 10 dez. 2026.
+
+3. AMALADOSS, Michael. *Pela estrada da vida: prática do diálogo inter-religioso*. São Paulo: Paulinas, 1995.
+
+4. RIBEIRO, Claudio de Oliveira. *Pluralismo e libertação*. São Paulo: Paulinas, 2014.

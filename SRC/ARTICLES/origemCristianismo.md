@@ -70,3 +70,11 @@ A resistência dos mártires e o crescimento contínuo dos fiéis tornaram invi�
 | **Édito de Tessalônica** | 380 d.C. | O imperador **Teodósio I** oficializou o cristianismo niceno como a religião oficial do Império Romano. |
 
 A partir desse período, a Igreja consolidou sua hierarquia (bispos, presbíteros e diáconos) e definiu o **cânone do Novo Testamento** (os 27 livros aceitos como sagrados), lançando as bases institucionais e teológicas que moldariam a Idade Média e os séculos seguintes.
+
+## Referências bibliográficas
+
+1. EUSÉBIO DE CESAREIA. *História Eclesiástica: os primeiros quatro séculos da Igreja Cristã*. Rio de Janeiro: CPAD, 2014.
+
+2. GATT, Pablo. Das perseguições à oficialização do Cristianismo no Império Romano: os relatos de Cipriano de Cartago e de Eusébio de Cesareia. *Mundo Livre: Revista Multidisciplinar*, Universidade Federal Fluminense. Disponível em: https://periodicos.uff.br/mundolivre/article/view/54240. Acesso em: 10 dez. 2026.
+
+3. PUCRS. Teologia: conheça a carreira que estuda sobre Deus, o comportamento da sociedade e a fé cristã. [Porto Alegre]. Disponível em: https://portal.pucrs.br/noticias/ensino/teologia-conheca-a-carreira-que-estuda-sobre-deus-o-comportamento-da-sociedade-e-a-fe-crista/. Acesso em: 10 dez. 2026.

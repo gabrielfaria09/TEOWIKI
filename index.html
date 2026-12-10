@@ -91,6 +91,41 @@
 
   <main>
 
+        <!-- Carrossel -->
+    <section class="carousel-section d-flex flex-column justify-content-center">
+
+      <h2 class="text-center mb-4">Uma prévia do meu trabalho:</h2>
+
+      <div class="carousel-track d-flex gap-4">
+
+        <figure class="slide">
+          <img src="SRC/ASSETS/IMAGES/INDEX/previa_1_index.png" alt="Prévia de um dos artigos">
+        </figure>
+
+        <figure class="slide">
+          <img src="SRC/ASSETS/IMAGES/INDEX/previa_2_index.png" alt="Trabalho do código-fonte">
+        </figure>
+
+        <figure class="slide">
+          <img src="SRC/ASSETS/IMAGES/INDEX/previa_3_index.png" alt="Fonte de pesquisa">
+        </figure>
+
+        <figure class="slide">
+          <img src="SRC/ASSETS/IMAGES/INDEX/previa_4_index.png" alt="Fonte de imagens">
+        </figure>
+
+        <!-- Sempre o último -->
+        <div class="slide slide-cta d-flex flex-column justify-content-center align-items-center gap-4 text-center">
+          <h3>Pronto para mergulhar?</h3>
+          <a href="SRC/PAGES/Catalogo.html" class="articles-link cta-btn">
+              Explorar prévia dos artigos
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+        </div>
+
+      </div>
+    </section>
+
     <!-- Conteúdo principal -->
     <section class="home-content container py-5">
 
@@ -267,6 +302,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
   <script src="SRC/JAVASCRIPT/mudarTema.js"></script>
   <script src="SRC/JAVASCRIPT/scroll.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="SRC/JAVASCRIPT/animacoes.js"></script>
 
 </body>
 </html>

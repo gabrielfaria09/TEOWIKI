@@ -581,3 +581,53 @@ body.dark-mode #catalogo-artigos .btn-primary{
     }
 
 }
+
+/* Carrossel (GSAP) */
+.carousel-section {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.carousel-section h2 {
+  font-family: "Palatino Linotype", Palatino, serif;
+}
+
+.carousel-track {
+  --w: min(80vw, 480px);
+  width: max-content;
+  padding: 0 calc(50vw - var(--w) / 2);
+}
+
+.slide {
+  flex: none;
+  width: var(--w);
+}
+
+.slide img {
+  width: 100%;
+  height: 55vh;
+  object-fit: cover;
+  border: 2px solid antiquewhite;
+  border-radius: .6rem;
+}
+
+.slide-cta {
+  border-radius: .6rem;
+  background: var(--brown-dark);
+  color: #fff8ed;
+}
+
+.cta-btn {
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  background: var(--gold);
+  color: var(--brown-dark);
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform .3s;
+}
+
+.cta-btn:hover {
+  transform: scale(1.07);
+}
