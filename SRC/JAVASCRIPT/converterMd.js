@@ -1,5 +1,5 @@
 
-/* CONVERSOR MARKDOWN - TEOWIKI */
+/* Conversor de markdown - TEOWIKI */
 
 document.addEventListener("DOMContentLoaded", carregarArtigo);
 
@@ -7,15 +7,15 @@ async function carregarArtigo() {
   const conteudo = document.querySelector("#conteudo-artigo");
 
   try {
-    // Identifica o artigo pela URL
-    const parametros = new URLSearchParams(window.location.search);
+    // Identifica o artigo pela URL.
+    const parametros = new URLSearchParams(window.location.search); //lê a partir do ?
     const id = parametros.get("id");
 
     if (!id) {
       throw new Error("Artigo não especificado.");
     }
 
-    // Carrega o catálogo
+    // Carrega o catálogo do JSON
     const resposta = await fetch("../ARTICLES/artigos.json");
 
     if (!resposta.ok) {
@@ -24,7 +24,7 @@ async function carregarArtigo() {
 
     const dados = await resposta.json();
 
-    // Localiza o artigo solicitado
+    // Localiza o artigo solicitado procurando pelo id.
     const artigo = dados.artigos.find(item => item.id === id);
 
     if (!artigo) {
@@ -74,8 +74,8 @@ function gerarSumario() {
 
   sumario.innerHTML = "<h2> Neste artigo </h2>";
 
-  const titulos = conteudo.querySelectorAll("h2, h3");
-  const idsUsados = new Set();
+  const titulos = conteudo.querySelectorAll("h2, h3"); //seleciona todos os subtítulos
+  const idsUsados = new Set(); //armazena valores únicos para não ter ids duplicados
 
   titulos.forEach(titulo => {
     const texto = titulo.textContent.trim();
@@ -90,6 +90,7 @@ function gerarSumario() {
     const original = id;
     let contador = 2;
 
+    //Adiciona números ao final caso haja ids duplicados.
     while (idsUsados.has(id)) {
       id = `${original}-${contador++}`;
     }

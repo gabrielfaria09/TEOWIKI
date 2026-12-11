@@ -1,3 +1,5 @@
+/* Gerador dinâmico do catálogo/biblioteca */
+
 
 document.addEventListener("DOMContentLoaded", carregarCatalogo);
 
@@ -5,7 +7,7 @@ async function carregarCatalogo() {
   const catalogo = document.querySelector("#catalogo-artigos");
 
   try {
-    const resposta = await fetch("../ARTICLES/artigos.json");
+    const resposta = await fetch("../ARTICLES/artigos.json"); //checa os artigos que existem no JSON
 
     if (!resposta.ok) {
       throw new Error("Erro ao carregar o catálogo.");
@@ -13,7 +15,7 @@ async function carregarCatalogo() {
 
     const dados = await resposta.json();
 
-    // Agrupa os artigos por categoria
+    // Agrupa os artigos por categoria : testa se a categoria do json já existe no array, se não, uma lista vazia é criada, e o artigo é adicionado.
     const categorias = {};
 
     dados.artigos.forEach(artigo => {
@@ -26,7 +28,7 @@ async function carregarCatalogo() {
 
     catalogo.innerHTML = "";
 
-    // Cria uma seção para cada categoria
+    // Cria uma seção para cada categoria, e depois usa um foreach para criar cada artigo.
     Object.entries(categorias).forEach(([categoria, artigos]) => {
       const secao = document.createElement("section");
       secao.classList.add("mb-5");
@@ -55,6 +57,8 @@ async function carregarCatalogo() {
         descricao.classList.add("card-text");
         descricao.textContent = artigo.descricao;
 
+        //O link dos artigos é o caminho relativo até a página de leitura, com a adição do id
+        //do artigo, para que o script converterMd.js possa diferenciar qual artigo ler.
         const link = document.createElement("a");
         link.classList.add("btn", "btn-primary");
         link.href = `../PAGES/Artigo.html?id=${encodeURIComponent(artigo.id)}`;
