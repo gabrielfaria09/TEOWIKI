@@ -322,6 +322,7 @@ h3,
 /* Catálogo */
 #catalogo-artigos{
     width: min(100% - 2rem, 1150px);
+    min-height: 800px;
     margin: 3rem auto;
 }
 
@@ -389,6 +390,10 @@ h3,
 }
 
 /* Página de leitura */
+#conteudo-artigo{
+    min-height: 1800px;
+}
+
 .table-of-contents{
     position: sticky;
     top: 100px;

@@ -1,7 +1,7 @@
-/*Função que implementa rolagem responsiva*/
-
 const barraScroll =  document.getElementById("RealProgress");
 
+//Subtrai a altura atual com a altura total, em seguida converte para porcentagem
+//e estiliza o atributo width da barraScroll.
 
 function rolagem(){
     const scrollAtual = window.scrollY;
@@ -9,7 +9,6 @@ function rolagem(){
     const porcentagem = (scrollAtual / maxScroll) * 100;
 
    barraScroll.style.width = porcentagem + "%"; 
-   console.log(porcentagem);
 }
 
-window.addEventListener('scroll', rolagem);
+window.addEventListener('scroll', rolagem); //a função é chamada com o rolar da tela

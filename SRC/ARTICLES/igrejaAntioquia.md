@@ -7,6 +7,10 @@ cristianismo primitivo. Segundo o livro de Atos, foi nessa comunidade
 que os discípulos de Jesus foram chamados de "cristãos" pela primeira
 vez (Atos 11:26).
 
+![Igreja de Antioquia](../ASSETS/IMAGES/CRISTIANISMO/imagem_1_igrejaAntioquia.JPG)
+
+*Igreja de Antioquia, preservada até hoje*
+
 ## Origem bíblica
 
 De acordo com o livro de Atos, a comunidade cristã de Antioquia surgiu
@@ -39,6 +43,10 @@ A tradição cristã associa a história da igreja de Antioquia à atuação de
 apóstolos como Pedro e Paulo. Ao longo dos séculos, Antioquia também se
 tornou uma importante sede eclesiástica, vinculada a diferentes
 tradições cristãs.
+
+![Santo Inácio de Antioquia](../ASSETS/IMAGES/CRISTIANISMO/imagem_2_igrejaAntioquia.jpg)
+
+*Santo Inácio de Antioquia, um dos bispos da Igreja de Antioquia*
 
 ## Antioquia e as viagens missionárias de Paulo
 

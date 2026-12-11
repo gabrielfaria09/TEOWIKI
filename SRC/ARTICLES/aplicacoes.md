@@ -16,7 +16,7 @@ Nos períodos antigo e medieval, a teologia não estava isolada das outras esfer
 *Arquitetura gótica de duas catedrais.*
 
 ![Representação de Santo Agostinho](../ASSETS/IMAGES/APLICACOES/imagem_3_aplicacoes.jpg)
-![Representação de São Tomás de Aquino](../ASSETS/IMAGES/APLICACOES/imagem_4_aplicacoes.jpg)
+![Representação de São Tomás de Aquino](../ASSETS/IMAGES/APLICACOES/imagem_4_aplicacoes.webp)
 
 *Representação de Santo Agostinho e São Tomás de Aquino.*
 

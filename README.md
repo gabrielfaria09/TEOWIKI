@@ -32,8 +32,6 @@ Os artigos são escritos em Markdown e carregados dinamicamente. Para publicar u
 | **[GSAP](https://gsap.com/) + ScrollTrigger** | Animações da página inicial (via CDN) |
 | **[Vercel](https://vercel.com/)** | Hospedagem |
  
-O projeto é um **site estático**: não usa framework, `package.json` nem etapa de build.
- 
 ## ▶️ Como rodar
  
 ### Online
@@ -45,7 +43,7 @@ Acesse [teowiki.vercel.app](https://teowiki.vercel.app).
 1. **Clone o repositório:**
  
    ```bash
-   git clone <url-do-repositorio>
+   git clone <https://github.com/gabrielfaria09/TEOWIKI.git>
    cd TEOWIKI
    ```
  
@@ -70,7 +68,7 @@ Acesse [teowiki.vercel.app](https://teowiki.vercel.app).
  
 ### Publicação (Vercel)
  
-Como o projeto é estático, a Vercel publica a pasta raiz sem configuração extra: basta importar o repositório e fazer o deploy. A cada novo `push`, o site é atualizado.
+A Vercel publica a pasta raiz sem configuração extra: basta importar o repositório e fazer o deploy. A cada novo `push`, o site é atualizado.
  
 ## ✍️ Como adicionar um novo artigo
  
@@ -130,7 +128,7 @@ artigos.json ──► catalogo.js ──► cards em Catalogo.html
     │       ├── APLICACOES/       # Imagens do artigo de aplicações
     │       ├── BRANDING/         # Logotipo e ícones (WhatsApp, Instagram)
     │       ├── CENTROS/          # Imagens do artigo de centros religiosos
-    │       ├── CRISTIANISMO/     # Imagens do artigo de origem do cristianismo
+    │       ├── CRISTIANISMO/     # Imagens dos artigos de Cristianismo
     │       ├── INDEX/            # Imagens da página inicial e do carrossel
     │       └── TEOLOGIA/         # Imagens do artigo "O que é teologia?"
     ├── CSS/
@@ -148,7 +146,8 @@ artigos.json ──► catalogo.js ──► cards em Catalogo.html
  
 ## 📞 Autoria
  
-Projeto idealizado e desenvolvido por **Gabriel Alves Faria**, estudante de Ciência da Computação apaixonado por teologia e filosofia.
+Projeto idealizado e desenvolvido por **Gabriel Alves Faria**, estudante de Desenvolvimento de Sistemas apaixonado por teologia e filosofia.
+O projeto está sob licença **MIT**, sinta-se livre para usá-lo.
  
 *Nota: os conteúdos usados para redigir os artigos e algumas imagens tiveram auxílio de Inteligência Artificial. Todos os direitos reservados © 2026.*
  
